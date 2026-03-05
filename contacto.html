@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/templatemo-prism-flux.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <title>Contacto</title>
+</head>
+
+<body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    
+                    <img src="images/logo.png" alt="Logo">
+                </div>
+                <span class="logo-text">
+                    
+                    <span class="flux"></span>
+                </span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" >Inicio</a></li>
+                <li>
+                 <a href="productos.html">Productos</a>
+    
+                <ul class="sub-menu">
+                    <li><a href="maquinaria.html">Maquinaria</a></li>                   
+                    <li><a href="repuestos.html">Repuestos</a></li>
+                </ul>
+                </li>
+                <li><a href="servicios.html">Soluciones Geoespaciales</a></li>
+                <li><a href="contacto.html"  class="nav-link active">Contacto</a></li>
+            </ul>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+<section class="contact-section">
+
+    <div class="contact-wrapper">
+
+        <!-- COLUMNA IZQUIERDA - FORMULARIO -->
+        <div class="contact-form-box">
+            <h2>CONTACTANOS</h2>
+
+            <form action="enviar-cotizacion.php" method="POST" class="contact-form">
+
+                <div class="row">
+                    <input type="text" name="nombres" placeholder="Nombres" required>
+                    <input type="text" name="apellidos" placeholder="Apellidos" required>
+                </div>
+
+                <select name="tipo_persona" id="tipo_persona" required>
+                    <option value="">Tipo de persona</option>
+                    <option value="Natural">Natural</option>
+                    <option value="Jurídica">Jurídica</option>
+                </select>
+
+                <div id="empresa-field" style="display:none;">
+                    <input type="text" name="empresa" placeholder="Nombre de la empresa">
+                </div>
+
+                <input type="text" name="documento" placeholder="Cédula / NIT" required>
+
+                <div class="row">
+                    <input type="tel" name="telefono" placeholder="Teléfono" required>
+                    <input type="email" name="email" placeholder="Correo electrónico" required>
+                </div>
+
+                <select name="motivo" required>
+                    <option value="">Motivo</option>
+                    <option value="Servicios">Servicios</option>
+                    <option value="Maquinaria">Maquinaria</option>
+                    <option value="Repuestos">Repuestos</option>
+                    <option value="Topografía">Topografía</option>
+                </select>
+
+                <textarea name="descripcion" placeholder="Descripción de la solicitud" required></textarea>
+
+                <button type="submit" class="btn-send">
+                    Enviar solicitud
+                </button>
+
+            </form>
+        </div>
+
+
+        <!-- COLUMNA DERECHA - INFO + REDES -->
+        <div class="contact-info-box">
+
+            <h3>Conecta con Nosotros</h3>
+
+            <p>
+                Estamos listos para brindarte soluciones en maquinaria,
+                repuestos y servicios especializados.
+                Tu proyecto merece respaldo profesional.
+            </p>
+
+            <div class="social-buttons">
+                <a href="#" class="social-btn whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+
+                <a href="#" class="social-btn facebook">
+                    <i class="fab fa-facebook-f"></i> Facebook
+                </a>
+
+                <a href="#" class="social-btn instagram">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+
+                
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="contact-cta">
+    <h2>Otras formas de contactarnos.</h2>
+
+<div class="cta-grid">
+
+        <div class="cta-itemm">
+            <img src="images/qr.png" alt="Información">
+            <h3>Correo</h3>
+            
+        </div>
+
+        <div class="cta-itemm">
+            <img src="images/qr.png" alt="Cotización">
+            <h3>WhatsApp</h3>
+          
+        </div>
+
+        <div class="cta-itemm">
+            <img src="images/qr.png" alt="Asesor">
+            <h3>Instagram</h3>
+            
+        </div>
+
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- CONTACTO -->
+        <div class="footer-col">
+            <h4>CONTACTO</h4>
+            <ul>
+
+                <li>
+                    <i class="fas fa-phone"></i>
+                    +57 314 2045430
+                </li>
+               
+                 <li>
+                    <i class="fas fa-envelope"></i>   
+                    ventas@georentalsas.com
+                </li>
+                 <li>
+                    <i class="fas fa-envelope"></i>
+                    gerentecomercial@georentalsas.com
+                </li>
+            </ul>
+        </div>
+
+        <!-- ENLACES -->
+        <div class="footer-col">
+            <h4>ENLACES RÁPIDOS</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+
+        <!-- REDES -->
+        <div class="footer-col">
+            <h4>SÍGUENOS</h4>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © Copyright 2025 | | Powered by Georental SAS.
+    </div>
+</footer>
+<script>
+/* Mostrar campo empresa si selecciona Jurídica */
+document.getElementById("tipo_persona").addEventListener("change", function() {
+    const empresaField = document.getElementById("empresa-field");
+    if (this.value === "Jurídica") {
+        empresaField.style.display = "block";
+    } else {
+        empresaField.style.display = "none";
+    }
+});
+</script>
+
+</body>
+</html>

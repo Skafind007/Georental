@@ -1,0 +1,287 @@
+/* ================== GRID ================== */
+.tiles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+/* ================== TILE ================== */
+.tiles article {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    height: 320px;
+}
+
+/* Imagen de fondo */
+.tiles article .image {
+    position: absolute;
+    inset: 0;
+}
+
+.tiles article .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Overlay de color */
+.tiles article::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.85;
+    z-index: 1;
+}
+
+/* Contenido */
+.tiles article a {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 2rem;
+    text-decoration: none;
+}
+
+.tiles article h2 {
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    font-size: 20px;
+}
+
+.tiles article .content {
+    max-width: 280px;
+    font-size: 15px;
+}
+
+/* ================== COLORES ================== */
+.tiles .style11::before { background: #2a2b29d7; }
+.tiles .style22::before { background: #2a2b29d7; }
+.tiles .style33::before { background: #2a2b29d7; }
+.tiles .style44::before { background: #1f2423; }
+.tiles .style55::before { background: #2e2e2ed8; }
+.tiles .style66::before { background: #1f2423e3; }
+
+/* ================== HOVER ================== */
+.tiles article:hover img {
+    transform: scale(1.05);
+}
+
+/* ================== MAIN ================== */
+#main {
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/* ================== PAGE TITLE ================== */
+.page-title {
+    margin-top: 140px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: #fffafa;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* ================== SEARCH ================== */
+.search-box {
+    position: relative;
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+/* INPUT */
+.search-box input {
+    width: 70%;
+    max-width: 800px;
+    min-width: 320px;
+    padding: 14px 56px 14px 24px;
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255,0.4);
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+/* BOTÓN LUPA (DESKTOP) */
+.search-btn {
+    position: absolute;
+    right: calc(50% - 370px);
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.search-btn img {
+    width: 26px;
+    height: 26px;
+    opacity: 0.85;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.search-btn:hover img {
+    transform: scale(1.15);
+    opacity: 1;
+}
+
+/* ================== SEARCH RESULTS ================== */
+.search-results {
+    position: absolute;
+    top: 72px;
+    width: 70%;
+    max-width: 800px;
+    background: #1b1b1b;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.5);
+    display: none;
+    overflow: hidden;
+    z-index: 999;
+}
+
+/* RESULTADO INDIVIDUAL */
+.search-results a,
+.search-results .no-results {
+    display: block;
+    padding: 14px 20px;
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    transition: background 0.25s ease;
+}
+
+.search-results a:hover {
+    background: rgba(154,160,255,0.15);
+}
+
+.search-results a span {
+    display: block;
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 4px;
+}
+
+.no-results {
+    text-align: center;
+    opacity: 0.6;
+}
+
+/* ================================================= */
+/* ================== RESPONSIVE ================== */
+/* ================================================= */
+
+/* ===== LAPTOP / TABLET GRANDE ===== */
+@media (max-width: 1200px) {
+    .tiles {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 992px) {
+
+    .page-title {
+        font-size: 30px;
+        margin-top: 130px;
+    }
+
+    .search-box input,
+    .search-results {
+        width: 85%;
+    }
+
+    .search-btn {
+        right: 8%;
+    }
+}
+
+/* ===== IPHONE X / MOBILE ===== */
+@media (max-width: 768px) {
+
+    .tiles {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .tiles article {
+        height: 260px;
+    }
+
+    .tiles article h2 {
+        font-size: 18px;
+        letter-spacing: 0.25em;
+    }
+
+    .tiles article .content {
+        font-size: 14px;
+        max-width: 90%;
+    }
+
+    .page-title {
+        font-size: 28px;
+        margin-top: 120px;
+    }
+
+    .search-box input,
+    .search-results {
+        width: 90%;
+        min-width: unset;
+    }
+
+    /* CORRECCIÓN LUPA EN MÓVIL */
+    .search-btn {
+        right: 6%;
+    }
+
+    .search-results {
+        top: 64px;
+        border-radius: 14px;
+    }
+}
+
+/* ===== MOBILE SMALL ===== */
+@media (max-width: 480px) {
+
+    .tiles article {
+        height: 220px;
+        border-radius: 14px;
+    }
+
+    .tiles article h2 {
+        font-size: 16px;
+        letter-spacing: 0.2em;
+    }
+
+    .page-title {
+        font-size: 24px;
+        margin-top: 110px;
+    }
+
+    .search-box input {
+        width: 95%;
+        font-size: 14px;
+        padding: 12px 48px 12px 20px;
+    }
+
+    .search-btn img {
+        width: 22px;
+        height: 22px;
+    }
+}
