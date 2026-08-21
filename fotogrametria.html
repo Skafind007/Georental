@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Excavadoras Medianas Hyundai</title>
+<title>Fotogrametría de Gran Escala</title>
 
 <link rel="stylesheet" href="css/templatemo-prism-flux.css">
 <link rel="stylesheet" href="css/marcasMaqui.css">
@@ -33,8 +33,8 @@
                  <a href="productos.html" >Productos</a>
     
                 <ul class="sub-menu">
-                    <li><a href="maquinaria.html">Maquinaria</a></li>                   
-                    <li><a href="repuestos.html" class="nav-link active">Repuestos</a></li>
+                    <li><a href="Maquinaria.html">Maquinaria</a></li>                   
+                    <li><a href="Repuestos.html" class="nav-link active">Repuestos</a></li>
                 </ul>
                 </li>
                 <li><a href="servicios.html">Soluciones Geoespaciales</a></li>
@@ -51,35 +51,50 @@
 <h1 class="page-title">Captura masiva de datos con precisión centimétrica para proyectos de infraestructura, minería y medio ambiente.</h1>
 
 <!-- ===== PRODUCTOS ===== -->
-<section class="product-detail" data-images='["images/p1.webp","images/p2.jpg","images/p3.jpg"]'>
-
+<section class="product-detail" data-images='[,"images/fot2.png","images/FOT3.jpeg"]'>
 
     <div class="product-gallery">
         <div class="main-image">
-            <img class="current-image" src="images/p1.webp">
+            <img class="current-image" src="images/fot2.png">
+            <video class="current-video" controls style="display:none;"></video>
+
             <button class="nav-btn prev">❮</button>
             <button class="nav-btn next">❯</button>
         </div>
 
         <div class="thumbnails">
-            <img src="images/p1.webp" class="active">
-            <img src="images/p2.jpg">
-            <img src="images/p3.jpg">
+            <img src="images/fot2.png" class="active">
+           
+            <img src="images/FOT3.jpeg">
+
+
         </div>
     </div>
+
     <div class="product-info">
         <h1 class="title">Fotogrametría de Gran Escala (RGB y Multiespectral)</h1>
-        
 
         <ul class="spec-list">
             <li><img src="images/h1.png"> Resolución: Sensores de 42 MP con GSD de hasta 0.7 cm/px.</li>
             <li><img src="images/h2.png"> Autonomía: Tecnología VTOL (WingtraOne) para cobertura eficiente de grandes extensiones.</li>
-            <li><img src="images/h3.png">Análisis Avanzado: Sensores Micasense RedEdge-P para generación de índices de vigor vegetal.</li>
-            <li><img src="images/h4.png">Entregables: Ortomosaicos georreferenciados y Modelos Digitales de Superficie (MDS).</li>
+            <li><img src="images/h3.png"> Análisis Avanzado: Sensores Micasense RedEdge-P para generación de índices de vigor vegetal.</li>
+            <li><img src="images/h4.png"> Entregables: Ortomosaicos georreferenciados y Modelos Digitales de Superficie (MDS).</li>
         </ul>
 
-      <a href="#" id="openModal" class="btn primary">Solicitar cotización</a>
+        <a href="#" class="btn primary openModal">Solicitar cotización</a>
+    </div>
 
+</section>
+
+<!-- ===== VIDEO DEL SERVICIO ===== -->
+<section class="product-video">
+    <h2>Visualización del servicio</h2>
+
+    <div class="video-container">
+        <video controls>
+            <source src="images/vi.mp4" type="video/mp4">
+            Tu navegador no soporta video.
+        </video>
     </div>
 </section>
 <!-- =====  ZOOM ===== -->
@@ -146,11 +161,22 @@
 
                 <li>
                     <i class="fas fa-phone"></i>
-                    +57 314 2045430
+                    +57 321 347 7028
+
                 </li>
-                <li>
+                 <li>
+                    <i class="fas fa-phone"></i>
+                    +57 313 2435689
+
+                </li>
+               
+                 <li>
+                    <i class="fas fa-envelope"></i>   
+                    ventas@georentalsas.com
+                </li>
+                 <li>
                     <i class="fas fa-envelope"></i>
-                    comercial@georentalsas.com
+                    gerentecomercial@georentalsas.com
                 </li>
             </ul>
         </div>
@@ -161,7 +187,7 @@
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="productos.html">Productos</a></li>
-                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="servicios.html">Soluciones Geoespaciales</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </div>
@@ -170,9 +196,9 @@
         <div class="footer-col">
             <h4>SÍGUENOS</h4>
             <div class="social-icons">
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61587830865564&locale=es_LA"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/georentalsas/"><i class="fab fa-instagram"></i></a>
+                
             </div>
         </div>
 
@@ -182,10 +208,62 @@
         © Copyright 2025 | | Powered by Georental SAS.
     </div>
 </footer>
+<a href="https://wa.me/+573132435689" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
 <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
 <script src="js/maquinaria.js"></script>
 <script src="js/search.js"></script>
 <script src="js/encuesta.js"></script>
+<script>
+    const container = document.querySelector('.product-detail');
+const media = JSON.parse(container.dataset.images);
+
+let index = 0;
+
+const img = document.querySelector('.current-image');
+const video = document.querySelector('.current-video');
+
+function showMedia(i) {
+    const file = media[i];
+
+    if (file.endsWith(".mp4")) {
+        img.style.display = "none";
+        video.style.display = "block";
+        video.src = file;
+        video.play();
+    } else {
+        video.pause();
+        video.style.display = "none";
+        img.style.display = "block";
+        img.src = file;
+    }
+}
+
+// Botones
+document.querySelector('.next').onclick = () => {
+    index = (index + 1) % media.length;
+    showMedia(index);
+};
+
+document.querySelector('.prev').onclick = () => {
+    index = (index - 1 + media.length) % media.length;
+    showMedia(index);
+};
+
+// Miniaturas clickeables
+document.querySelectorAll('.thumbnails img, .thumbnails video').forEach((el, i) => {
+    el.addEventListener('click', () => {
+        index = i;
+        showMedia(index);
+    });
+});
+
+// Inicial
+showMedia(index);
+</script>
+<script src="js/barra.js"></script>
+<script src="js/index.js"></script>
 </body>
 </html>

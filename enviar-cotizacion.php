@@ -70,8 +70,9 @@ $descripcion
 /* ================== ENVIAR ================== */
 
 if (mail($to, $subject, $message, $headers)) {
-    echo "Solicitud enviada correctamente";
+    header("Location: index.html?estado=ok");
 } else {
-    echo "Error al enviar la solicitud";
+    header("Location: index.html?estado=error");
 }
+exit;
 ?>
