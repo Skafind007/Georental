@@ -483,7 +483,18 @@ body::after {
     font-weight: 400;
 }
 
-.cta-btn {
+.btn.primary.openModal {
+    padding: 14px 30px;
+    border: 1px solid #000;
+    color: #000;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.btn.primary.openModal:hover {
+    background: #000;
+    color: #fff;
+}
+.cta-btn  {
     padding: 14px 30px;
     border: 1px solid #000;
     color: #000;
@@ -929,15 +940,7 @@ body::after {
     gap: 14px;
 }
 
-@media (max-width: 600px) {
-    .modal-box {
-        padding: 28px;
-    }
 
-    .modal .row {
-        flex-direction: column;
-    }
-}
 
 /* ===== CAPTCHA ===== */
 .g-recaptcha {
@@ -965,6 +968,48 @@ body::after {
 .btn-send:hover {
     transform: translateY(-1px);
     box-shadow: 0 8px 18px rgba(255,180,0,.35);
+}
+
+@media (max-width: 600px) {
+
+    .modal {
+        align-items: flex-start;
+        overflow-y: auto;
+        padding: 12px;
+    }
+
+    .modal-box {
+        width: 100%;
+        max-width: 100%;
+        padding: 18px;
+        border-radius: 12px;
+
+        max-height: none; /* 👈 importante */
+        height: auto;
+    }
+
+    .modal .row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .modal form input,
+    .modal form textarea,
+    .modal form select {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .btn-send {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    /* 🔥 CAPTCHA RESPONSIVE */
+    .g-recaptcha {
+        transform: scale(0.85);
+        transform-origin: center;
+    }
 }
 
 .whatsapp-float {
